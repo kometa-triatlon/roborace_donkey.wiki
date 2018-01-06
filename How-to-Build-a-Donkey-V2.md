@@ -1,6 +1,6 @@
 Parts needed:
 * [[Chassis HSP 94186|https://www.ebay.de/itm/RC-HSP-Kidking-Monster-Truck-1-16-RTR-Elektro-2-4-GHz-Akku-Ladegegerat/191608808104?hash=item2c9cc662a8:g:LTcAAOSwjVVViBSf]] - 99 Euro
-* [[Raspberry Pi 3 model B|https://www.amazon.de/Raspberry-Pi-Model-ARM-Cortex-A53-Bluetooth/dp/B01CD5VC92]] + [[case|https://www.amazon.de/Premium-Case-Raspberry-Pi-Modell/dp/B00MQLB1N6]] + [[SD card 16GB|https://www.amazon.de/SanDisk-Ultra-microSDHC-Speicherkarte-Adapter/dp/B073S9SFK2]] - 33,98 + 4,30 + 9,99 Euro
+* [[Raspberry Pi 3 model B|https://www.amazon.de/Raspberry-Pi-Model-ARM-Cortex-A53-Bluetooth/dp/B01CD5VC92]] + [[case|https://www.amazon.de/Premium-Case-Raspberry-Pi-Modell/dp/B00N2WQBNS?th=1]] + [[SD card 16GB|https://www.amazon.de/SanDisk-Ultra-microSDHC-Speicherkarte-Adapter/dp/B073S9SFK2]] - 33,98 + 4,30 + 9,99 Euro
 * [[PCA9685 Servo Driver|https://www.amazon.de/AZDelivery-PCA9685-Servotreiber-Raspberry-Mikrocontroller/dp/B072N8G7Y9]] - 8,99 Euro
 * [[USB Power bank 5200mAh|https://www.amazon.de/Anker-5200mAh-Kompakter-Tragbarer-Ladegerät-Rot/dp/B015ZIJC8W]] - 14,99 Euro
 * [[Wide angle camera for Raspberry Pi|https://www.amazon.de/SainSmart-Fish-Eye-Camera-Raspberry-Arduino/dp/B00N1YJKFS]] - 31,99 Euro
