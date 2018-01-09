@@ -1,10 +1,10 @@
 Parts needed:
-* [[Chassis HSP 94186|https://www.ebay.de/itm/RC-HSP-Kidking-Monster-Truck-1-16-RTR-Elektro-2-4-GHz-Akku-Ladegegerat/191608808104?hash=item2c9cc662a8:g:LTcAAOSwjVVViBSf]] - 99 Euro
+* Chassis HSP 94186 - 89 Euro at [[dj-modellbau.de|http://www.dj-modellbau.de/shop/RC-Autos/Trucks/HSP-Kidking-Monster-Truck-1-16-RTR-Elektro-2-4-GHz-Fernsteuerung-Akku-Ladegeraet::2290.html]], 99 Euro at [[eBay|https://www.ebay.de/itm/RC-HSP-Kidking-Monster-Truck-1-16-RTR-Elektro-2-4-GHz-Akku-Ladegegerat/191608808104?hash=item2c9cc662a8:g:LTcAAOSwjVVViBSf]]
 * [[Raspberry Pi 3 model B|https://www.amazon.de/Raspberry-Pi-Model-ARM-Cortex-A53-Bluetooth/dp/B01CD5VC92]] + [[case|https://www.amazon.de/Premium-Case-Raspberry-Pi-Modell/dp/B00N2WQBNS?th=1]] + [[SD card 16GB|https://www.amazon.de/SanDisk-Ultra-microSDHC-Speicherkarte-Adapter/dp/B073S9SFK2]] - 33,98 + 4,30 + 9,99 Euro
 * [[PCA9685 Servo Driver|https://www.amazon.de/AZDelivery-PCA9685-Servotreiber-Raspberry-Mikrocontroller/dp/B072N8G7Y9]] - 8,99 Euro
-* [[USB Power bank 5200mAh|https://www.amazon.de/Anker-5200mAh-Kompakter-Tragbarer-Ladegerät-Rot/dp/B015ZIJC8W]] - 14,99 Euro
+* [[USB Power bank 5200mAh|https://www.amazon.de/dp/B076GYC79D/]] - 14,99 Euro
 * [[Wide angle camera for Raspberry Pi|https://www.amazon.de/SainSmart-Fish-Eye-Camera-Raspberry-Arduino/dp/B00N1YJKFS]] - 31,99 Euro
 * [[M2x6 Screws|https://www.amazon.de/Zylinderkopfschraube-Innensechskant-M2x6-Edelstahl-Stk/dp/B00S2U8WOG]] + [[M2,5x12 Screws|https://www.amazon.de/sourcingmap®-Edelstahl-Sechskantschlüssel-Rändelschrauben-Schrauben/dp/B015A31D84]] - 0,99 + 3,87 Euro
 * [[Female to female jumper wires|https://www.amazon.de/Aukru-20cm-female-female-Steckbrücken-Drahtbrücken/dp/B00OL6JZ3C]] - 3,99 Euro
 
-Total price - 212,09 Euro
+Total price - 202,09 Euro
